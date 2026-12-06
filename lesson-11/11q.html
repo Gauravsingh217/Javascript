@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+
+<head></head>
+
+<body>
+  <script>
+    function findIndex(array, word) {
+      for (let i = 0; i < array.length; i++) {
+        if (array[i] === word) {
+          return i;
+        }
+      }
+      return -1;
+    }
+
+    // Call the function and log the results to the browser console
+    console.log(findIndex(['green', 'red', 'blue', 'red'], 'red')); 
+    console.log(findIndex(['green', 'red', 'blue', 'red'], 'yellow')); 
+  </script>
+</body>
+
+</html>
